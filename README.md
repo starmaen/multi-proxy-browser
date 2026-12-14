@@ -10,6 +10,17 @@ A browser with many independent profiles, for Windows and for Android.
 ![windows](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)
 ![android](https://img.shields.io/badge/platform-Android%209%2B-green)
 
+## Download
+
+No sign-in is needed. Click the link and the file downloads.
+
+- **Windows 10/11 (x64):** [MultiProxyBrowser-1.0.0-x64.exe](https://github.com/starmaen/multi-proxy-browser/releases/download/v1.0.0-windows/MultiProxyBrowser-1.0.0-x64.exe)
+- **Android 9+:** [MultiProxyBrowser-1.0.0-android.apk](https://github.com/starmaen/multi-proxy-browser/releases/download/v1.0.0-android/MultiProxyBrowser-1.0.0-android.apk)
+
+All files are on the [Releases page](https://github.com/starmaen/multi-proxy-browser/releases).
+
+Windows: run the `.exe`. Windows may show a warning because the file is not signed. Click **More info**, then **Run anyway**.
+
 ## How it works
 
 Each profile uses a separate Electron session (`persist:profile-<id>`). The proxy is set on that session only. So profile A and profile B never share cookies, and they can use different proxies at the same time.
@@ -45,7 +56,7 @@ npm run dist
 
 The installer is written to `dist/`.
 
-On Linux or macOS, use GitHub Actions instead: open the **Actions** tab, choose **Build Windows app**, click **Run workflow**, then download `multi-proxy-browser-windows` from the run.
+On Linux or macOS, use GitHub Actions instead: open the **Actions** tab, choose **Build Windows app**, click **Run workflow**, then download `multi-proxy-browser-windows` from the run. This needs a GitHub sign-in. The ready files are in [Releases](https://github.com/starmaen/multi-proxy-browser/releases), and those need no sign-in.
 
 ## The Android app
 
@@ -60,11 +71,11 @@ Android gives one process one proxy. So the app has 8 windows (slots). You can m
 
 Install it:
 
-1. Open the **Actions** tab and choose **Build Android app**.
-2. Click **Run workflow** and wait for the green mark.
-3. Open the run and download `multi-proxy-browser-android`.
-4. Unzip the file and copy the `.apk` to the phone.
-5. On the phone, open the file and allow the install.
+1. [Download the APK](https://github.com/starmaen/multi-proxy-browser/releases/download/v1.0.0-android/MultiProxyBrowser-1.0.0-android.apk) on the phone.
+2. Open the file. If the phone asks, allow **Install unknown apps** for your browser or file manager.
+3. Tap **Install**.
+
+To build the APK yourself: open the **Actions** tab, choose **Build Android app**, click **Run workflow**, and download `multi-proxy-browser-android` from the run.
 
 Limits of the Android app:
 
