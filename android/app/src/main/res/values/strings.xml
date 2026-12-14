@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multi Proxy Browser</string>
+    <string name="new_profile">+ New profile</string>
+    <string name="empty">No profiles yet. Tap + New profile.</string>
+    <string name="go">Go</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="my_ip">My IP</string>
+    <string name="reload">Reload</string>
+    <string name="home">Home</string>
+    <string name="profile_name">Name</string>
+    <string name="profile_type">Proxy type</string>
+    <string name="profile_host">Proxy host</string>
+    <string name="profile_port">Proxy port</string>
+    <string name="profile_user">User name (optional)</string>
+    <string name="profile_pass">Password (optional)</string>
+    <string name="profile_home">Home page</string>
+</resources>
