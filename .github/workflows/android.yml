@@ -25,9 +25,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Set up the Android SDK
-        uses: android-actions/setup-android@v3
-
+      # The runner already has the Android SDK and the licenses.
       - name: Build the APK
         working-directory: android
         run: gradle assembleDebug --no-daemon --stacktrace
