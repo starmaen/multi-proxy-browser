@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'" />
+    <title>Multi Proxy Browser</title>
+    <link rel="stylesheet" href="manager.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="logo">MPB</span>
+        <div>
+          <h1>Multi Proxy Browser</h1>
+          <p>Every profile: own window, own cookies, own proxy.</p>
+        </div>
+      </div>
+      <button id="newProfile" class="primary">New profile</button>
+    </header>
+
+    <main>
+      <section id="list" class="grid"></section>
+      <p id="empty" class="empty" hidden>No profiles yet. Click "New profile" to start.</p>
+    </main>
+
+    <div id="modal" class="modal" hidden>
+      <form id="form" class="card">
+        <h2 id="formTitle">New profile</h2>
+        <input type="hidden" id="id" />
+
+        <label>Name<input id="name" required maxlength="40" placeholder="Profile 1" /></label>
+
+        <label>Color<input id="color" type="color" value="#4f8ef7" /></label>
+
+        <label>Start page<input id="startUrl" placeholder="https://example.com" /></label>
+
+        <fieldset>
+          <legend>Proxy</legend>
+          <label
+            >Type
+            <select id="mode">
+              <option value="direct">No proxy (direct)</option>
+              <option value="http">HTTP</option>
+              <option value="https">HTTPS</option>
+              <option value="socks5">SOCKS5</option>
+              <option value="socks4">SOCKS4</option>
+            </select>
+          </label>
+          <div class="row">
+            <label>Host<input id="host" placeholder="127.0.0.1" /></label>
+            <label class="small">Port<input id="port" type="number" min="1" max="65535" placeholder="8080" /></label>
+          </div>
+          <div class="row">
+            <label>User name (optional)<input id="username" autocomplete="off" /></label>
+            <label>Password (optional)<input id="password" type="password" autocomplete="off" /></label>
+          </div>
+        </fieldset>
+
+        <p id="error" class="error" hidden></p>
+
+        <div class="actions">
+          <button type="button" id="cancel" class="ghost">Cancel</button>
+          <button type="submit" class="primary">Save</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="manager.js"></script>
+  </body>
+</html>

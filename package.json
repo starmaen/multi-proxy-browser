@@ -1,0 +1,47 @@
+{
+  "name": "multi-proxy-browser",
+  "productName": "Multi Proxy Browser",
+  "version": "1.0.0",
+  "description": "Multi-profile proxy browser for Windows. Every profile has its own window, its own cookies and its own proxy. No login. No Telegram.",
+  "main": "src/main.js",
+  "license": "MIT",
+  "author": "starmaen",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --publish never",
+    "dist:linux": "electron-builder --linux AppImage --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.starmaen.multiproxybrowser",
+    "productName": "Multi Proxy Browser",
+    "artifactName": "MultiProxyBrowser-${version}-${arch}.${ext}",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Multi Proxy Browser"
+    }
+  }
+}
